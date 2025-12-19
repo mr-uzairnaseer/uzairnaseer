@@ -1,0 +1,23 @@
+{
+  "name": "Uzair Naseer - Full-Stack Developer & Project Manager",
+  "short_name": "Uzair Naseer",
+  "description": "Expert Full-Stack Developer and Project Manager specializing in end-to-end web solutions, from brainstorming to deployment.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#FF4F01",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/images/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity", "developer"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false
+}

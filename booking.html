@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Uzair Naseer - Full-Stack Developer & Project Manager</title>
+    <meta name="description" content="Book a free consultation with Uzair Naseer, expert full-stack developer and project manager. Discuss your project ideas and get professional development services.">
+    <meta name="keywords" content="contact Uzair Naseer, hire full-stack developer, consultation, schedule call, project management, Uzair Naseer">
+    <meta name="author" content="Uzair Naseer">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://uzairnaseer.com/booking.html">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://uzairnaseer.com/booking.html">
+    <meta property="og:title" content="Contact Uzair Naseer - Schedule a Consultation">
+    <meta property="og:description" content="Book a free consultation with Uzair Naseer for your web development project.">
+    
+    <link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="assets/fonts/remixicon.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/output.css">
+
+    <style>
+        /* Custom styles for form inner fields */
+        #schedule-form input,
+        #schedule-form textarea,
+        #schedule-form select {
+            background-color: #fffbf7; /* Light background for contrast */
+            border: 1px solid #bebebe; /* Consistent border color */
+            border-radius: 10px;
+            padding: 12px 20px;
+            font-size: 1.125rem; /* 18px, matching text-lg */
+            font-family: 'Bricolage Grotesque', sans-serif; /* Consistent with font-bricolage */
+            color: #333; /* Darker text for readability */
+            transition: all 0.3s ease; /* Smooth transitions for hover/focus */
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        /* Focus state */
+        #schedule-form input:focus,
+        #schedule-form textarea:focus,
+        #schedule-form select:focus {
+            border-color: #ff4f01; /* Primary color from index.html */
+            box-shadow: 0 0 8px rgba(255, 79, 1, 0.2); /* Subtle glow */
+            outline: none;
+            background-color: #fff; /* White background on focus */
+        }
+
+        /* Hover state */
+        #schedule-form input:hover,
+        #schedule-form textarea:hover,
+        #schedule-form select:hover {
+            border-color: #ff4f01; /* Primary color */
+            background-color: #fff;
+        }
+
+        /* Placeholder styling */
+        #schedule-form input::placeholder,
+        #schedule-form textarea::placeholder {
+            color: #777775; /* Matches text-[rgb(119,119,125)] from index.html */
+            opacity: 0.7;
+            font-size: 1.125rem;
+        }
+
+        /* Select dropdown arrow styling */
+        #schedule-form select {
+            appearance: none; /* Remove default arrow */
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23777775' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 20px center;
+            padding-right: 40px; /* Space for custom arrow */
+        }
+
+        /* Error state for invalid fields */
+        #schedule-form input:invalid[required]:focus,
+        #schedule-form select:invalid[required]:focus {
+            border-color: #e63946; /* Red for error */
+            box-shadow: 0 0 8px rgba(230, 57, 70, 0.2);
+        }
+
+        /* Disabled state */
+        #schedule-form input:disabled,
+        #schedule-form textarea:disabled,
+        #schedule-form select:disabled {
+            background-color: #e0e0e0;
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+
+        /* Textarea specific */
+        #schedule-form textarea {
+            resize: none;
+            height: 120px;
+        }
+
+        /* Adjust grid column widths */
+        #schedule-call .grid.lg\:grid-cols-\[40\%_auto\] {
+            grid-template-columns: 50% auto; /* Increase form width, decrease FAQ width */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="preloader z-[999] fixed w-full h-screen left-0 top-0 overflow-hidden">
+        <svg viewbox="0 0 1000 1000" preserveaspectratio="none">
+            <path id="preloaderSvg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
+        </svg>
+        <div class="preloader-heading absolute top-0 left-0 flex justify-center items-center w-full h-full">
+            <div class="load-text text-xl font-extralight uppercase tracking-[15px] text-white">
+                <span>L</span><span>o</span><span>a</span><span>d</span><span>i</span><span>n</span><span>g</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- header start -->
+    <header id="header" class="fixed top-0 py-5 w-full z-50 bg-background transition-all duration-500">
+        <div class="container">
+            <div class="flex justify-between items-center">
+                <a href="index.html">
+                    <img src="assets/images/logos/logo.png" alt="Uzair Naseer Logo" class="lg:max-w-[160px] max-w-[120px]" />
+                </a>
+                <div class="text-3xl mt-1 cursor-pointer block lg:hidden" id="menu-toggle">
+                    <i class="ri-menu-line"></i>
+                </div>
+                <nav id="menu"
+                    class="lg:bg-secondary bg-black-300 lg:rounded-[50px] lg:static absolute left-0 top-16 z-50 w-full max-h-0 overflow-hidden opacity-0 invisible lg:max-h-full lg:opacity-100 lg:visible lg:w-auto transition-all duration-500 ease-linear">
+                    <ul class="flex lg:flex-row flex-col">
+                        <li class="border-b border-b-black-100 lg:border-b-0">
+                            <a href="index.html#how"
+                                class="text-[#dedede] font-medium font-bricolage px-5 py-2.5 inline-block hover:text-primary transition-all duration-500">How I Work</a>
+                        </li>
+                        <li class="border-b border-b-black-100 lg:border-b-0">
+                            <a href="index.html#services"
+                                class="text-[#dedede] font-medium font-bricolage px-5 py-2.5 inline-block hover:text-primary transition-all duration-500">Services</a>
+                        </li>
+                        <li class="border-b border-b-black-100 lg:border-b-0">
+                            <a href="index.html#projects"
+                                class="text-[#dedede] font-medium font-bricolage px-5 py-2.5 inline-block hover:text-primary transition-all duration-500">Projects</a>
+                        </li>
+                        <li class="border-b border-b-black-100 lg:border-b-0">
+                            <a href="index.html#pricing"
+                                class="text-[#dedede] font-medium font-bricolage px-5 py-2.5 inline-block hover:text-primary transition-all duration-500">Hire Me</a>
+                        </li>
+                        <li class="border-b border-b-black-100 lg:border-b-0">
+                            <a href="index.html#faqs"
+                                class="text-[#dedede] font-medium font-bricolage px-5 py-2.5 inline-block hover:text-primary transition-all duration-500">FAQs</a>
+                        </li>
+                        
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- header end -->
+
+    <!-- Schedule Call Section Start -->
+    <section id="schedule-call" class="lg:pt-[200px] pt-[120px] lg:pb-25 pb-15">
+        <div class="container">
+            <div class="text-center pb-15 fadeInUp" data-delay="0.2">
+                <h3
+                    class="border border-[#bebebe] py-2.5 px-5 rounded-3xl md:text-base md:leading-5 text-sm inline-block font-normal mb-[5px]">
+                    <i class="ri-video-chat-line text-primary"></i> Free Consultation
+                </h3>
+                <h2
+                    class="xl:leading-[90px] xl:text-[80px] md:leading-[60px] md:text-[50px] leading-[50px] text-[40px] text-black-100 font-medium">
+                    Let’s Discuss Your Project</h2>
+                <p class="md:text-xl md:leading-7 text-base mt-2">Book a free 15-minute call to share your ideas, explore solutions, and plan the next steps with a full-stack expert.</p>
+            </div>
+            <div class="grid lg:grid-cols-3 gap-x-6 gap-y-12.5 lg:pt-15 pt-0">
+                <div class="flex flex-col items-center text-center relative sm:px-[25px] px-0 ">
+                    <div
+                        class="lg:w-[65px] lg:h-[65px] w-12.5 h-12.5 rounded-full flex items-center justify-center border border-[rgba(0,0,0,.08)] relative">
+                        <i class="ri-shake-hands-line text-[25px]"></i>
+                        <div
+                            class="overlay-list absolute -right-2 -top-2 bg-primary flex justify-center items-center text-white lg:w-7.5 lg:h-7.5 w-6 h-6 rounded-full">
+                            <span class="lg:font-medium text-sm">01</span>
+                        </div>
+                    </div>
+                    <div class="lg:pt-6 pt-5">
+                        <div class="title-box">
+                            <h3 class="lg:text-[32px] text-[26px] lg:leading-[30px] font-bold"><a href="#">Brainstorm & Plan</a>
+                            </h3>
+                        </div>
+                        <div class="text-box lg:mt-[22px] mt-4">
+                            <p class="text-lg font-medium leading-7">We start by discussing your idea, setting goals, and planning with project management tools to keep everything on track.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col items-center text-center relative sm:px-[25px] px-0 ">
+                    <div class="absolute top-0 left-[-110px] opacity-50 lg:block hidden">
+                        <img src="assets/images/shapes/workprocess-shape2.png" alt="shapes">
+                    </div>
+                    <div
+                        class="lg:w-[65px] lg:h-[65px] w-12.5 h-12.5 rounded-full flex items-center justify-center border border-[rgba(0,0,0,.08)] relative">
+                        <i class="ri-global-fill text-[25px]"></i>
+                        <div
+                            class="overlay-list absolute -right-2 -top-2 bg-primary flex justify-center items-center text-white lg:w-7.5 lg:h-7.5 w-6 h-6 rounded-full">
+                            <span class="lg:font-medium text-sm">02</span>
+                        </div>
+                    </div>
+                    <div class="lg:pt-6 pt-5">
+                        <div class="title-box">
+                            <h3 class="lg:text-[32px] text-[26px] lg:leading-[30px] font-bold"><a href="#">Design & Develop</a>
+                            </h3>
+                        </div>
+                        <div class="text-box lg:mt-[22px] mt-4">
+                            <p class="text-lg font-medium leading-7">I create designs and build the code, iterating based on your feedback to make sure it meets your vision.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col items-center text-center relative sm:px-[25px] px-0 ">
+                    <div class="absolute top-0 left-[-110px] opacity-50 lg:block hidden">
+                        <img src="assets/images/shapes/workprocess-shape1.png" alt="shapes">
+                    </div>
+                    <div
+                        class="lg:w-[65px] lg:h-[65px] w-12.5 h-12.5 rounded-full flex items-center justify-center border border-[rgba(0,0,0,.08)] relative">
+                        <i class="ri-stack-line text-[25px]"></i>
+                        <div
+                            class="overlay-list absolute -right-2 -top-2 bg-primary flex justify-center items-center text-white lg:w-7.5 lg:h-7.5 w-6 h-6 rounded-full">
+                            <span class="lg:font-medium text-sm">03</span>
+                        </div>
+                    </div>
+                    <div class="lg:pt-6 pt-5">
+                        <div class="title-box">
+                            <h3 class="lg:text-[32px] text-[26px] lg:leading-[30px] font-bold"><a href="#">Deploy & Support</a>
+                            </h3>
+                        </div>
+                        <div class="text-box lg:mt-[22px] mt-4">
+                            <p class="text-lg font-medium leading-7">Once ready, I deploy your project and provide ongoing support to ensure it runs smoothly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <br>
+            <br>
+            <div class="grid lg:grid-cols-[50%_auto] md:grid-cols-2 gap-6">
+                <!-- Form Section -->
+                <div class="p-12.5 rounded-[15px] border border-[rgba(0,0,0,0.05)] bg-white fadeInUp" data-delay="0.4">
+                    <h3 class="lg:text-3xl text-2xl font-medium mb-5">Schedule Your Call</h3>
+                    <form id="schedule-form" action="https://api.web3forms.com/submit" method="POST" class="flex flex-col gap-5" aria-label="Schedule a Consultation Form">
+                        <!-- Web3Forms Access Key -->
+                        <input type="hidden" name="access_key" value="13a8d173-8ce7-409b-8bfe-fa7590d3c4e9">
+                        <input type="hidden" name="subject" value="New Consultation Request from Website">
+                        <input type="hidden" name="from_name" value="Uzair Naseer Portfolio">
+                        <input type="checkbox" name="botcheck" style="display: none;">
+                        
+                        <div class="flex flex-col text-left">
+                            <label for="name" class="text-lg font-medium mb-2">Your Name <span class="text-primary">*</span></label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required autofocus
+                                class="border border-[#bebebe] rounded-[10px] py-3 px-5 text-lg focus:outline-none focus:border-primary"
+                                aria-required="true">
+                        </div>
+                        <div style="height: 20px;"></div>
+                        <div class="flex flex-col text-left">
+                            <label for="email" class="text-lg font-medium mb-2">Your Email <span class="text-primary">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required
+                                class="border border-[#bebebe] rounded-[10px] py-3 px-5 text-lg focus:outline-none focus:border-primary"
+                                aria-required="true">
+                        </div>
+                        <div style="height: 20px;"></div>
+                        <div class="flex flex-col text-left">
+                            <label for="message" class="text-lg font-medium mb-2">Project Details (Optional)</label>
+                            <textarea id="message" name="message" placeholder="Tell me about your project"
+                                class="border border-[#bebebe] rounded-[10px] py-3 px-5 text-lg h-[120px] resize-none focus:outline-none focus:border-primary"
+                                aria-label="Project details"></textarea>
+                        </div>
+                        <div style="height: 20px;"></div>
+                        <div class="flex flex-col text-left">
+                            <label for="date" class="text-lg font-medium mb-2">Preferred Date <span class="text-primary">*</span></label>
+                            <input type="date" id="date" name="date" required
+                                class="border border-[#bebebe] rounded-[10px] py-3 px-5 text-lg focus:outline-none focus:border-primary"
+                                aria-required="true">
+                        </div>
+                        <div style="height: 20px;"></div>
+                        <div class="flex flex-col text-left">
+                            <label for="availability" class="text-lg font-medium mb-2">Preferred Time Slot <span class="text-primary">*</span></label>
+                            <select id="availability" name="availability" required
+                                class="border border-[#bebebe] rounded-[10px] py-3 px-5 text-lg focus:outline-none focus:border-primary"
+                                aria-required="true">
+                                <option value="">Select a time slot</option>
+                                <option value="Morning (9 AM - 12 PM UTC)">Morning (9 AM - 12 PM UTC)</option>
+                                <option value="Afternoon (1 PM - 4 PM UTC)">Afternoon (1 PM - 4 PM UTC)</option>
+                                <option value="Evening (5 PM - 8 PM UTC)">Evening (5 PM - 8 PM UTC)</option>
+                            </select>
+                        </div>
+                        <div style="height: 20px;"></div>
+                        <button type="submit" id="submit-btn"
+                            class="btn bg-primary text-secondary border-primary hover:bg-black-200 hover:text-white mt-5">
+                            Schedule Now <i class="ri-video-chat-line"></i>
+                        </button>
+                    </form>
+                    <div id="form-success" class="hidden mt-5 text-lg text-primary font-medium">
+                        Thank you! Your request has been submitted. I'll confirm your call soon.
+                    </div>
+                    <div id="form-error" class="hidden mt-5 text-lg text-red-600 font-medium">
+                        Something went wrong. Please try again or email me directly.
+                    </div>
+                    <p class="text-lg mt-5">Prefer email? <a href="mailto:hello@uzairnaseer.com"
+                            class="text-primary hover:underline">hello@uzairnaseer.com</a></p>
+                </div>
+
+                <!-- FAQs Section -->
+                <div class="p-12.5 rounded-[15px] border border-[rgba(0,0,0,0.05)] bg-white fadeInUp" data-delay="0.6">
+                    <div class="flex flex-col gap-[15px] lg:pl-7.5">
+                        <div class="accordion-item">
+                            <br>
+                            <br>
+                            <h2 data-open="false"
+                                class="accordion-header flex justify-between items-center lg:text-[22px] text-lg rounded-[10px] border border-[#ccc] py-4 px-5 font-medium cursor-pointer">
+                                What technologies do you specialize in?
+                                <span class="inline-block w-[11px] h-[11px] rounded-full bg-secondary shrink-0"></span>
+                            </h2>
+                            <div
+                                class="accordion-body max-h-0 overflow-hidden opacity-0 invisible px-5 py-0 transition-all duration-500">
+                                <p class="mb-4">I work with a range of tech stacks including React, Node.js, Python, AWS, and more. Let's discuss your needs.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 data-open="false"
+                                class="accordion-header flex justify-between items-center lg:text-[22px] text-lg rounded-[10px] border border-[#ccc] py-4 px-5 font-medium cursor-pointer">
+                                How do you manage projects remotely?
+                                <span class="inline-block w-[11px] h-[11px] rounded-full bg-secondary shrink-0"></span>
+                            </h2>
+                            <div
+                                class="accordion-body max-h-0 overflow-hidden opacity-0 invisible px-5 py-0 transition-all duration-500">
+                                <p class="mb-4">I use tools like Slack, Trello, and Zoom for communication and tracking progress.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 data-open="false"
+                                class="accordion-header flex justify-between items-center lg:text-[22px] text-lg rounded-[10px] border border-[#ccc] py-4 px-5 font-medium cursor-pointer">
+                                What are your rates?
+                                <span class="inline-block w-[11px] h-[11px] rounded-full bg-secondary shrink-0"></span>
+                            </h2>
+                            <div
+                                class="accordion-body max-h-0 overflow-hidden opacity-0 invisible px-5 py-0 transition-all duration-500">
+                                <p class="mb-4">Rates vary by project. Hourly starts at $50/hr, or fixed quotes for defined scopes.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 data-open="false"
+                                class="accordion-header flex justify-between items-center lg:text-[22px] text-lg rounded-[10px] border border-[#ccc] py-4 px-5 font-medium cursor-pointer">
+                                How long does a typical project take?
+                                <span class="inline-block w-[11px] h-[11px] rounded-full bg-secondary shrink-0"></span>
+                            </h2>
+                            <div
+                                class="accordion-body max-h-0 overflow-hidden opacity-0 invisible px-5 py-0 transition-all duration-500">
+                                <p class="mb-4">It depends on scope, but I aim for efficient timelines with regular updates.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 data-open="false"
+                                class="accordion-header flex justify-between items-center lg:text-[22px] text-lg rounded-[10px] border border-[#ccc] py-4 px-5 font-medium cursor-pointer">
+                                Do you offer revisions?
+                                <span class="inline-block w-[11px] h-[11px] rounded-full bg-secondary shrink-0"></span>
+                            </h2>
+                            <div
+                                class="accordion-body max-h-0 overflow-hidden opacity-0 invisible px-5 py-0 transition-all duration-500">
+                                <p class="mb-4">Yes, I include revisions to ensure you're happy with the final product.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 data-open="false"
+                                class="accordion-header flex justify-between items-center lg:text-[22px] text-lg rounded-[10px] border border-[#ccc] py-4 px-5 font-medium cursor-pointer">
+                                Can you handle both frontend and backend?
+                                <span class="inline-block w-[11px] h-[11px] rounded-full bg-secondary shrink-0"></span>
+                            </h2>
+                            <div
+                                class="accordion-body max-h-0 overflow-hidden opacity-0 invisible px-5 py-0 transition-all duration-500">
+                                <p class="mb-4">Absolutely, as a full-stack developer, I manage both sides seamlessly.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 data-open="false"
+                                class="accordion-header flex justify-between items-center lg:text-[22px] text-lg rounded-[10px] border border-[#ccc] py-4 px-5 font-medium cursor-pointer">
+                                How do you manage projects remotely?
+                                <span class="inline-block w-[11px] h-[11px] rounded-full bg-secondary shrink-0"></span>
+                            </h2>
+                            <div
+                                class="accordion-body max-h-0 overflow-hidden opacity-0 invisible px-5 py-0 transition-all duration-500">
+                                <p class="mb-4">I use tools like Slack, Trello, and Zoom for communication and tracking progress.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 data-open="false"
+                                class="accordion-header flex justify-between items-center lg:text-[22px] text-lg rounded-[10px] border border-[#ccc] py-4 px-5 font-medium cursor-pointer">
+                                What are your rates?
+                                <span class="inline-block w-[11px] h-[11px] rounded-full bg-secondary shrink-0"></span>
+                            </h2>
+                            <div
+                                class="accordion-body max-h-0 overflow-hidden opacity-0 invisible px-5 py-0 transition-all duration-500">
+                                <p class="mb-4">Rates vary by project. Hourly starts at $50/hr, or fixed quotes for defined scopes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Schedule Call Section End -->
+
+    <section class="lg:pt-25 pt-15">
+        <div class="container">
+            <div class="lg:w-[80%] w-full text-center mx-auto bg-black-200 lg:py-[70px] lg:px-20 py-10 px-10 lg:rounded-[40px] rounded-[30px] fadeInUp"
+                data-delay="0.2">
+                <h3 class="md:text-3xl md:leading-[48px] text-2xl leading-9 text-white">I've turned ideas into fully functional products for businesses big and small. From initial brainstorming to final deployment, I manage every step with reliable project management to ensure everything runs smoothly and delivers on time.</h3>
+                <div class="pt-12.5 flex flex-col items-center">
+                    <div style="display:inline-block; padding:3px; border-radius:50%; background:linear-gradient(45deg, #FF4F01, #FFF6EC, #FF4F01);">
+      <img src="assets/images/about/image.png" 
+           alt="Uzair Naseer" 
+           title="Uzair Naseer"
+           style="border-radius:50%; width:140px; height:140px;" 
+           class="mx-auto">
+    </div>
+                    <h2 class="pt-2.5 lg:text-3xl text-2xl text-white">Uzair Naseer</h2>
+                    <p class="text-white">Full-Stack Developer & Project Manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <br>
+    <br>
+
+    <footer>
+        <div class="pt-12.5 pb-10">
+            <div class="container">
+                <div class="flex lg:flex-row flex-col items-center justify-between gap-y-4">
+                    <div class="copyright-text">
+                        <p>Copyright <a href="index.html" class="text-primary">&copy;Uzair Naseer</a> All Rights Reserved.</p>
+                    </div>
+                    <ul class="flex flex-wrap justify-center gap-x-7.5 gap-y-3">
+                        <li><a href="index.html#projects">Latest Projects</a></li>
+                        <li><a href="index.html#pricing">Hire Me</a></li>
+                        <li><a href="schedule-call.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="scroll-to-top" class="z-40 fixed right-2.5 bottom-5 w-10 h-10 items-center justify-center cursor-pointer"
+        style="display: none;">
+        <i class="ri-arrow-up-s-line absolute text-primary"></i>
+        <svg id="rounded-scroll" width="100%" height="100%" viewBox="-1 -1 102 102" stroke="#ff4f01" stroke-width="4"
+            fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
+        </svg>
+    </div>
+
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script>
+        // Preloader
+        $(document).ready(function() {
+            setTimeout(function() {
+                $('.preloader').fadeOut(500, function() {
+                    $(this).remove();
+                });
+            }, 1000);
+        });
+
+        // Form validation and submission with Web3Forms
+        $(document).ready(function() {
+            $('#schedule-form').on('submit', async function(e) {
+                e.preventDefault();
+                
+                const form = this;
+                const submitBtn = $('#submit-btn');
+                const formData = new FormData(form);
+                
+                // Disable button and show loading state
+                submitBtn.prop('disabled', true).html('Sending... <i class="ri-loader-4-line animate-spin"></i>');
+                
+                try {
+                    const response = await fetch('https://api.web3forms.com/submit', {
+                        method: 'POST',
+                        body: formData
+                    });
+                    
+                    const data = await response.json();
+                    
+                    if (data.success) {
+                        // Show success message
+                        $('#form-success').removeClass('hidden');
+                        $('#form-error').addClass('hidden');
+                        form.reset();
+                        
+                        // Hide success message after 7 seconds
+                        setTimeout(() => {
+                            $('#form-success').addClass('hidden');
+                        }, 7000);
+                    } else {
+                        throw new Error('Form submission failed');
+                    }
+                } catch (error) {
+                    console.error('Error:', error);
+                    $('#form-error').removeClass('hidden');
+                    $('#form-success').addClass('hidden');
+                    
+                    // Hide error message after 7 seconds
+                    setTimeout(() => {
+                        $('#form-error').addClass('hidden');
+                    }, 7000);
+                } finally {
+                    // Re-enable button
+                    submitBtn.prop('disabled', false).html('Schedule Now <i class="ri-video-chat-line"></i>');
+                }
+            });
+            
+            // Check for success parameter in URL
+            if (window.location.hash === '#success') {
+                $('#form-success').removeClass('hidden');
+                setTimeout(() => {
+                    $('#form-success').addClass('hidden');
+                    window.location.hash = '';
+                }, 7000);
+            }
+        });
+    </script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
